@@ -1,5 +1,5 @@
 {
-    "fleetmaster": "merethin",
+    "fleetmaster": "oseao",
     "nova_marshals": [
         "missouria",
         "oseao",
@@ -7,10 +7,10 @@
         "merethin"
     ],
     "marshals": [
-        "kadaizee"
+        "kadaizee",
+        "untecna"
     ],
     "high_vanguards": [
-        "untecna",
         "pellon_wesaurps",
         "eltran_space_force",
         "elite"
