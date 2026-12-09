@@ -1,25 +1,27 @@
 {
     "luminarchs": [
-        { "nation": "oseao", "discord": "@osionicboom" },
-        { "nation": "irenae", "discord": "@irenaika" }
+        { "nation": "oseao", "discord": "@venusheartfilia" },
+        { "nation": "irenae", "discord": "@irenaens" }
     ],
     "aetherion": { "nation": "stevist_guam", "discord": "@greatkitteh" },
-    "skyweaver": { "nation": "imantica", "discord": "@ryuhimesama" },
+    "skyweaver": { "nation": "foixla", "discord": "@comradeevelyn" },
     "aethereal_council": [
-        { "nation": "aav", "discord": "@queerlyfe" },
+        { "nation": "kaidan", "discord": "@kaidan04" },
         { "nation": "centennium", "discord": "@centennium" },
         { "nation": "alainian_federation", "discord": "@celialeaves" },
-        { "nation": "idinist", "discord": "@amd_ryzen_8600g" }
+        { "nation": "idinist", "discord": "@idinist" },
+        { "nation": "ubertas", "discord": "@lil_soyuz1898" }
     ],
-    "flamewarden": { "nation": "idinist", "discord": "@amd_ryzen_8600g" },
-    "vice_flamewardens": [],
+    "flamewarden": { "nation": "idinist", "discord": "@idinist" },
+    "vice_flamewardens": [
+        { "nation": "cessarea", "discord": "@brit0001" }
+    ],
     "ministers": {
-        "Foreign Affairs": {"nation": "alainian_federation", "discord": "@celialeaves" },
-        "World Assembly Affairs": {"nation": "ubertas", "discord": "@lil_soyuz1898" },
-        "Media": {"nation": "aav", "discord": "@queerlyfe" },
-        "Culture": {"nation": "foixla", "discord": "@comradeevelyn" },
-        "Gameside": {"nation": "centennium", "discord": "@centennium" },
-        "Information": {"nation": "rkd", "discord": "@plibbsy" },
-        "Recruitment": {"nation": "kadaizee", "discord": "@newryans" }
+        "Foreign Affairs": {"nation": "ubertas", "discord": "@lil_soyuz1898" },
+        "World Assembly Affairs": {"nation": "alainian_federation", "discord": "@celialeaves" },
+        "Media": {"nation": "centennium", "discord": "@centennium" },
+        "Arts": {"nation": "untecna", "discord": "@untecna" },
+        "Gameside": {"nation": "kadaizee", "discord": "@newryans" },
+        "Outreach": {"nation": "merethin", "discord": "@iris.dreamer" }
     }
 }
